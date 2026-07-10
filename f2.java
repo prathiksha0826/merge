@@ -1,3 +1,6 @@
 public class f2{
-    //created in master branch
+    public static void main(String[] args) {
+        System.out.println("Updated in Release Branch");
+        //created in master branch
+    }
 }
